@@ -1,3 +1,5 @@
+
+
 # Weibo Downloader
 
 ## Overview
@@ -49,6 +51,7 @@ Weibo Downloader can be used in two primary ways:
     ``````
 
 ## Input Parameters
+Provide exactly one of **username** or **uid**.
 - **username**: Weibo username (string).
 - **uid**: Weibo user ID (string).
 - **save_path_csv**: Path to save posts in CSV format (string).
